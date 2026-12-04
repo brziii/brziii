@@ -15,3 +15,7 @@ IT student focused on systems administration, networking, and virtualization. Th
 | Scripting | PowerShell · Bash · SQL |
 
 
+
+## Featured project
+
+**[homelab](https://github.com/brziii/homelab)**: a self-hosted virtualization and networking lab. Build notes, configs and a troubleshooting log.
